@@ -4,9 +4,15 @@
 </picture>
 
 <p align="center">
-  我是 <b>LEoogl</b>，很高兴认识你！
-  我正在学习Go、Docker等技术，如果你有什么指导欢迎联系我！</a>
+  <img src="./assets/intro.svg" width="500" alt="你好，我是 LEoogl，很高兴认识你！我正在学习 Go 和 Docker，欢迎联系我，交流想法和建议。">
 </p>
+
+### 🧑‍💻 About me
+
+- 🔭 I'm exploring **AI agents** and **retrieval-augmented generation (RAG)**.
+- 🧩 I contributed a [fix for duplicate tasks](https://github.com/zszz3/AgentHerd/pull/244) to [AgentHerd](https://github.com/zszz3/AgentHerd).
+- 🌱 I'm learning **Go** and **Docker** · 🎓 **Southeast University**
+- 💬 Ask me about **Java**, **Python**, **JavaScript** and **TypeScript**.
 
 ### Tech stack
 

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="50" viewBox="0 0 500 50" role="img" aria-labelledby="intro-title">
+  <title id="intro-title">你好，我是 LEoogl，很高兴认识你！我正在学习 Go 和 Docker。欢迎联系我，交流想法和建议！</title>
+  <style>
+    text {font: 600 24px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif; fill:#1e4267}
+    .focus {fill:#006b89}
+    .accent {fill:#6c42bf}
+    .caret {fill:#02879c}
+    @media(prefers-color-scheme:dark) {
+      text {fill:#d7eaff}
+      .focus,.caret {fill:#74f6ec}
+      .accent {fill:#c4a4ff}
+    }
+    @keyframes blink {0%,45%{opacity:1}50%,96%{opacity:0.1}100%{opacity:1}}
+    @keyframes sentence {0%,30.7%{opacity:1}33.32%,100%{opacity:0}}
+    @keyframes type0{0.000%{transform:translateX(0px)}0.560%{transform:translateX(24px)}1.120%{transform:translateX(48px)}1.680%{transform:translateX(72px)}2.240%{transform:translateX(96px)}2.800%{transform:translateX(120px)}3.360%{transform:translateX(128px)}3.920%{transform:translateX(142.5px)}4.480%{transform:translateX(157px)}5.040%{transform:translateX(171.5px)}5.600%{transform:translateX(186px)}6.160%{transform:translateX(200.5px)}6.720%{transform:translateX(215px)}7.280%{transform:translateX(239px)}7.840%{transform:translateX(263px)}8.400%{transform:translateX(287px)}8.960%{transform:translateX(311px)}9.520%{transform:translateX(335px)}10.080%{transform:translateX(359px)}10.640%{transform:translateX(383px)}11.200%{transform:translateX(407px)}100%{transform:translateX(407px)}}
+    @keyframes type1{0.000%{transform:translateX(0px)}0.622%{transform:translateX(24px)}1.244%{transform:translateX(48px)}1.867%{transform:translateX(72px)}2.489%{transform:translateX(96px)}3.111%{transform:translateX(120px)}3.733%{transform:translateX(128px)}4.356%{transform:translateX(142.5px)}4.978%{transform:translateX(157px)}5.600%{transform:translateX(165px)}6.222%{transform:translateX(189px)}6.844%{transform:translateX(197px)}7.467%{transform:translateX(211.5px)}8.089%{transform:translateX(226px)}8.711%{transform:translateX(240.5px)}9.333%{transform:translateX(255px)}9.956%{transform:translateX(269.5px)}10.578%{transform:translateX(284px)}11.200%{transform:translateX(308px)}100%{transform:translateX(308px)}}
+    @keyframes type2{0.000%{transform:translateX(0px)}0.800%{transform:translateX(24px)}1.600%{transform:translateX(48px)}2.400%{transform:translateX(72px)}3.200%{transform:translateX(96px)}4.000%{transform:translateX(120px)}4.800%{transform:translateX(144px)}5.600%{transform:translateX(168px)}6.400%{transform:translateX(192px)}7.200%{transform:translateX(216px)}8.000%{transform:translateX(240px)}8.800%{transform:translateX(264px)}9.600%{transform:translateX(288px)}10.400%{transform:translateX(312px)}11.200%{transform:translateX(336px)}100%{transform:translateX(336px)}}
+    @media(prefers-reduced-motion:no-preference){
+      .caret {animation:blink 1.1s linear infinite}
+      .row0{animation:sentence 15s linear 0s infinite}
+      .move0{animation:type0 15s steps(1,end) 0s infinite}
+      .row1{animation:sentence 15s linear -10s infinite}
+      .move1{animation:type1 15s steps(1,end) -10s infinite}
+      .row2{animation:sentence 15s linear -5s infinite}
+      .move2{animation:type2 15s steps(1,end) -5s infinite}
+    }
+  </style>
+  <g transform="translate(46 0)" opacity="1" class="row0">
+    <clipPath id="crop0" clipPathUnits="userSpaceOnUse">
+      <rect x="-500" width="500" height="50" transform="translate(407 0)" class="move0"/>
+    </clipPath>
+    <path d="M-23 17l7 7-7 7-2-2 5-5-5-5z" class="accent"/>
+    <g clip-path="url(#crop0)"><text x="0" y="33">你</text><text x="24" y="33">好</text><text x="48" y="33">，</text><text x="72" y="33">我</text><text x="96" y="33">是</text><text x="128" y="33" class="focus" textLength="87" lengthAdjust="spacingAndGlyphs" style="font-family:Consolas,monospace">LEoogl</text><text x="215" y="33">，</text><text x="239" y="33">很</text><text x="263" y="33">高</text><text x="287" y="33">兴</text><text x="311" y="33">认</text><text x="335" y="33">识</text><text x="359" y="33">你</text><text x="383" y="33">！</text></g>
+    <g class="move0" transform="translate(407 0)">
+      <rect class="caret" x="2" y="12" rx="1.5" width="3" height="25"/>
+    </g>
+  </g>
+  <g transform="translate(96 0)" opacity="0" class="row1">
+    <clipPath id="crop1" clipPathUnits="userSpaceOnUse">
+      <rect x="-500" width="500" height="50" transform="translate(308 0)" class="move1"/>
+    </clipPath>
+    <path d="M-23 17l7 7-7 7-2-2 5-5-5-5z" class="accent"/>
+    <g clip-path="url(#crop1)"><text x="0" y="33">我</text><text x="24" y="33">正</text><text x="48" y="33">在</text><text x="72" y="33">学</text><text x="96" y="33">习</text><text x="128" y="33" class="focus" textLength="29" lengthAdjust="spacingAndGlyphs" style="font-family:Consolas,monospace">Go</text><text x="165" y="33">和</text><text x="197" y="33" class="focus" textLength="87" lengthAdjust="spacingAndGlyphs" style="font-family:Consolas,monospace">Docker</text><text x="284" y="33">。</text></g>
+    <g class="move1" transform="translate(308 0)">
+      <rect class="caret" x="2" y="12" rx="1.5" width="3" height="25"/>
+    </g>
+  </g>
+  <g transform="translate(82 0)" opacity="0" class="row2">
+    <clipPath id="crop2" clipPathUnits="userSpaceOnUse">
+      <rect x="-500" width="500" height="50" transform="translate(336 0)" class="move2"/>
+    </clipPath>
+    <path d="M-23 17l7 7-7 7-2-2 5-5-5-5z" class="accent"/>
+    <g clip-path="url(#crop2)"><text x="0" y="33">欢</text><text x="24" y="33">迎</text><text x="48" y="33">联</text><text x="72" y="33">系</text><text x="96" y="33">我</text><text x="120" y="33">，</text><text x="144" y="33">交</text><text x="168" y="33">流</text><text x="192" y="33">想</text><text x="216" y="33">法</text><text x="240" y="33">和</text><text x="264" y="33">建</text><text x="288" y="33">议</text><text x="312" y="33">！</text></g>
+    <g class="move2" transform="translate(336 0)">
+      <rect class="caret" x="2" y="12" rx="1.5" width="3" height="25"/>
+    </g>
+  </g>
+</svg>
