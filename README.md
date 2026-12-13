@@ -4,7 +4,7 @@
 </picture>
 
 <p align="center">
-  我是 <b>LEoogl</b>，喜欢研究大模型如何读懂<a href="https://github.com/LiuJiaXing1220/EvoHarnessAlert">一条告警</a>、<a href="https://github.com/LiuJiaXing1220/zhiguang">一篇文章</a>，或<a href="https://github.com/LiuJiaXing1220/ibn_llm">一句网络配置需求</a>。
+  我是 <b>LEoogl</b>，</a>。
 </p>
 
 ### Tech stack
