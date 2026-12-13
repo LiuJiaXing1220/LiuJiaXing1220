@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 740 236" role="img" aria-label="LEoogl · Java / Python / TypeScript">
+  <defs>
+    <linearGradient id="orb-night" x1="0" y1="0" x2="1" y2="0.9">
+      <stop stop-color="#080f21"/><stop offset=".58" stop-color="#101e39"/><stop offset="1" stop-color="#223461"/>
+    </linearGradient>
+    <radialGradient id="orb-sea" cx=".32" cy=".18" r=".85">
+      <stop stop-color="#acfff5"/><stop offset=".22" stop-color="#469bcd"/><stop offset=".6" stop-color="#304389"/><stop offset=".94" stop-color="#151938"/><stop offset="1" stop-color="#5c73c4"/>
+    </radialGradient>
+    <radialGradient id="orb-mist">
+      <stop stop-color="#68c2f7" stop-opacity=".36"/><stop offset="1" stop-color="#4887ec" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="orb-ice">
+      <stop stop-color="#a4f8f4"/><stop offset=".47" stop-color="#fff"/><stop offset="1" stop-color="#ab99ff"/>
+    </linearGradient>
+    <pattern id="orb-stars" width="181" height="87" patternUnits="userSpaceOnUse">
+      <g fill="#cdebf9"><circle cx="24" cy="76" r="1" opacity=".55"/><circle cx="107" cy="60" r=".75"/><circle cx="155" cy="11" r="1" opacity=".5"/><circle cx="60" cy="33" r=".7"/></g>
+    </pattern>
+    <clipPath id="orb-body"><circle cx="735" cy="111" r="79"/></clipPath>
+  <linearGradient id="streak"><stop stop-color="#aefffc"/><stop offset="1" stop-color="#a8bbff" stop-opacity="0"/></linearGradient>
+    <style>
+    @keyframes reveal {
+      0%,50%,100% {clip-path:inset(0 100% 0 0)}
+      18%,42% {clip-path:inset(0 0 0 0)}
+    }
+    @keyframes caret {
+      0%,100% {transform:translateX(0)}
+      36%,84% {transform:translateX(364px)}
+    }
+    @keyframes flash {0%,46% {opacity:1} 55%,100% {opacity:.1}}
+    @keyframes glint {0%,100% {opacity:.28} 50% {opacity:1}}
+    @keyframes trail {
+      0% {transform:translate(0,0);opacity:0}
+      3% {opacity:.9}
+      15% {transform:translate(-165px,66px);opacity:0}
+      100% {opacity:0}
+    }
+    @keyframes drift {0% {transform:rotate(-9deg)} 100% {transform:rotate(12deg)}}
+    @media (prefers-reduced-motion:no-preference){
+      .typing {transform-box:fill-box;animation:reveal 14s steps(26,end) infinite}
+      .second {opacity:1;animation-delay:-7s}
+      .cursor {animation:caret 7s steps(26,end) infinite}
+      .cursor path {animation:flash 1.12s linear infinite}
+      .glint {animation:glint 3.8s ease-in-out infinite}
+      .dust {animation:glint 6s ease-in-out -4s infinite}
+      .shoot {animation:trail 9s linear -2s infinite}
+      .slow {animation:trail 11s linear -6s infinite}
+      .spin {transform-origin:735px 111px;animation:drift 14s ease-in-out infinite alternate}
+    @keyframes orb0f{0%{transform:translate(537.00px,111.00px);opacity:0}1.25%{transform:translate(537.61px,115.32px);opacity:1}2.5%{transform:translate(539.44px,119.60px);opacity:1}3.75%{transform:translate(542.47px,123.84px);opacity:1}5%{transform:translate(546.69px,128.00px);opacity:1}6.25%{transform:translate(552.07px,132.05px);opacity:1}7.5%{transform:translate(558.58px,135.97px);opacity:1}8.75%{transform:translate(566.18px,139.74px);opacity:1}10%{transform:translate(574.81px,143.33px);opacity:1}11.25%{transform:translate(584.44px,146.72px);opacity:1}12.5%{transform:translate(594.99px,149.89px);opacity:1}13.75%{transform:translate(606.41px,152.82px);opacity:1}15%{transform:translate(618.62px,155.50px);opacity:1}16.25%{transform:translate(631.55px,157.90px);opacity:1}17.5%{transform:translate(645.11px,160.01px);opacity:1}18.75%{transform:translate(659.23px,161.81px);opacity:1}20%{transform:translate(673.81px,163.31px);opacity:1}21.25%{transform:translate(688.78px,164.48px);opacity:1}22.5%{transform:translate(704.03px,165.32px);opacity:1}23.75%{transform:translate(719.47px,165.83px);opacity:1}25%{transform:translate(735.00px,166.00px);opacity:1}26.25%{transform:translate(750.53px,165.83px);opacity:1}27.5%{transform:translate(765.97px,165.32px);opacity:1}28.75%{transform:translate(781.22px,164.48px);opacity:1}30%{transform:translate(796.19px,163.31px);opacity:1}31.25%{transform:translate(810.77px,161.81px);opacity:1}32.5%{transform:translate(824.89px,160.01px);opacity:1}33.75%{transform:translate(838.45px,157.90px);opacity:1}35%{transform:translate(851.38px,155.50px);opacity:1}36.25%{transform:translate(863.59px,152.82px);opacity:1}37.5%{transform:translate(875.01px,149.89px);opacity:1}38.75%{transform:translate(885.56px,146.72px);opacity:1}40%{transform:translate(895.19px,143.33px);opacity:1}41.25%{transform:translate(903.82px,139.74px);opacity:1}42.5%{transform:translate(911.42px,135.97px);opacity:1}43.75%{transform:translate(917.93px,132.05px);opacity:1}45%{transform:translate(923.31px,128.00px);opacity:1}46.25%{transform:translate(927.53px,123.84px);opacity:1}47.5%{transform:translate(930.56px,119.60px);opacity:1}48.75%{transform:translate(932.39px,115.32px);opacity:1}50%{transform:translate(933.00px,111.00px);opacity:1}50.01%,100%{opacity:0}} .orb0f{animation:orb0f 12s linear -1.5s infinite}@keyframes orb0b{0%{transform:translate(537.00px,111.00px);opacity:0}1.25%{transform:translate(537.61px,106.68px);opacity:1}2.5%{transform:translate(539.44px,102.40px);opacity:1}3.75%{transform:translate(542.47px,98.16px);opacity:1}5%{transform:translate(546.69px,94.00px);opacity:1}6.25%{transform:translate(552.07px,89.95px);opacity:1}7.5%{transform:translate(558.58px,86.03px);opacity:1}8.75%{transform:translate(566.18px,82.26px);opacity:1}10%{transform:translate(574.81px,78.67px);opacity:1}11.25%{transform:translate(584.44px,75.28px);opacity:1}12.5%{transform:translate(594.99px,72.11px);opacity:1}13.75%{transform:translate(606.41px,69.18px);opacity:1}15%{transform:translate(618.62px,66.50px);opacity:1}16.25%{transform:translate(631.55px,64.10px);opacity:1}17.5%{transform:translate(645.11px,61.99px);opacity:1}18.75%{transform:translate(659.23px,60.19px);opacity:1}20%{transform:translate(673.81px,58.69px);opacity:1}21.25%{transform:translate(688.78px,57.52px);opacity:1}22.5%{transform:translate(704.03px,56.68px);opacity:1}23.75%{transform:translate(719.47px,56.17px);opacity:1}25%{transform:translate(735.00px,56.00px);opacity:1}26.25%{transform:translate(750.53px,56.17px);opacity:1}27.5%{transform:translate(765.97px,56.68px);opacity:1}28.75%{transform:translate(781.22px,57.52px);opacity:1}30%{transform:translate(796.19px,58.69px);opacity:1}31.25%{transform:translate(810.77px,60.19px);opacity:1}32.5%{transform:translate(824.89px,61.99px);opacity:1}33.75%{transform:translate(838.45px,64.10px);opacity:1}35%{transform:translate(851.38px,66.50px);opacity:1}36.25%{transform:translate(863.59px,69.18px);opacity:1}37.5%{transform:translate(875.01px,72.11px);opacity:1}38.75%{transform:translate(885.56px,75.28px);opacity:1}40%{transform:translate(895.19px,78.67px);opacity:1}41.25%{transform:translate(903.82px,82.26px);opacity:1}42.5%{transform:translate(911.42px,86.03px);opacity:1}43.75%{transform:translate(917.93px,89.95px);opacity:1}45%{transform:translate(923.31px,94.00px);opacity:1}46.25%{transform:translate(927.53px,98.16px);opacity:1}47.5%{transform:translate(930.56px,102.40px);opacity:1}48.75%{transform:translate(932.39px,106.68px);opacity:1}50%{transform:translate(933.00px,111.00px);opacity:1}50.01%,100%{opacity:0}} .orb0b{animation:orb0b 12s linear -7.5s infinite}@keyframes orb1f{0%{transform:translate(578.00px,111.00px);opacity:0}1.25%{transform:translate(578.48px,113.59px);opacity:1}2.5%{transform:translate(579.93px,116.16px);opacity:1}3.75%{transform:translate(582.34px,118.70px);opacity:1}5%{transform:translate(585.68px,121.20px);opacity:1}6.25%{transform:translate(589.95px,123.63px);opacity:1}7.5%{transform:translate(595.11px,125.98px);opacity:1}8.75%{transform:translate(601.14px,128.24px);opacity:1}10%{transform:translate(607.98px,130.40px);opacity:1}11.25%{transform:translate(615.62px,132.43px);opacity:1}12.5%{transform:translate(623.98px,134.33px);opacity:1}13.75%{transform:translate(633.04px,136.09px);opacity:1}15%{transform:translate(642.72px,137.70px);opacity:1}16.25%{transform:translate(652.97px,139.14px);opacity:1}17.5%{transform:translate(663.72px,140.40px);opacity:1}18.75%{transform:translate(674.92px,141.49px);opacity:1}20%{transform:translate(686.48px,142.38px);opacity:1}21.25%{transform:translate(698.35px,143.09px);opacity:1}22.5%{transform:translate(710.44px,143.59px);opacity:1}23.75%{transform:translate(722.68px,143.90px);opacity:1}25%{transform:translate(735.00px,144.00px);opacity:1}26.25%{transform:translate(747.32px,143.90px);opacity:1}27.5%{transform:translate(759.56px,143.59px);opacity:1}28.75%{transform:translate(771.65px,143.09px);opacity:1}30%{transform:translate(783.52px,142.38px);opacity:1}31.25%{transform:translate(795.08px,141.49px);opacity:1}32.5%{transform:translate(806.28px,140.40px);opacity:1}33.75%{transform:translate(817.03px,139.14px);opacity:1}35%{transform:translate(827.28px,137.70px);opacity:1}36.25%{transform:translate(836.96px,136.09px);opacity:1}37.5%{transform:translate(846.02px,134.33px);opacity:1}38.75%{transform:translate(854.38px,132.43px);opacity:1}40%{transform:translate(862.02px,130.40px);opacity:1}41.25%{transform:translate(868.86px,128.24px);opacity:1}42.5%{transform:translate(874.89px,125.98px);opacity:1}43.75%{transform:translate(880.05px,123.63px);opacity:1}45%{transform:translate(884.32px,121.20px);opacity:1}46.25%{transform:translate(887.66px,118.70px);opacity:1}47.5%{transform:translate(890.07px,116.16px);opacity:1}48.75%{transform:translate(891.52px,113.59px);opacity:1}50%{transform:translate(892.00px,111.00px);opacity:1}50.01%,100%{opacity:0}} .orb1f{animation:orb1f 9s linear -5.7s infinite}@keyframes orb1b{0%{transform:translate(578.00px,111.00px);opacity:0}1.25%{transform:translate(578.48px,108.41px);opacity:1}2.5%{transform:translate(579.93px,105.84px);opacity:1}3.75%{transform:translate(582.34px,103.30px);opacity:1}5%{transform:translate(585.68px,100.80px);opacity:1}6.25%{transform:translate(589.95px,98.37px);opacity:1}7.5%{transform:translate(595.11px,96.02px);opacity:1}8.75%{transform:translate(601.14px,93.76px);opacity:1}10%{transform:translate(607.98px,91.60px);opacity:1}11.25%{transform:translate(615.62px,89.57px);opacity:1}12.5%{transform:translate(623.98px,87.67px);opacity:1}13.75%{transform:translate(633.04px,85.91px);opacity:1}15%{transform:translate(642.72px,84.30px);opacity:1}16.25%{transform:translate(652.97px,82.86px);opacity:1}17.5%{transform:translate(663.72px,81.60px);opacity:1}18.75%{transform:translate(674.92px,80.51px);opacity:1}20%{transform:translate(686.48px,79.62px);opacity:1}21.25%{transform:translate(698.35px,78.91px);opacity:1}22.5%{transform:translate(710.44px,78.41px);opacity:1}23.75%{transform:translate(722.68px,78.10px);opacity:1}25%{transform:translate(735.00px,78.00px);opacity:1}26.25%{transform:translate(747.32px,78.10px);opacity:1}27.5%{transform:translate(759.56px,78.41px);opacity:1}28.75%{transform:translate(771.65px,78.91px);opacity:1}30%{transform:translate(783.52px,79.62px);opacity:1}31.25%{transform:translate(795.08px,80.51px);opacity:1}32.5%{transform:translate(806.28px,81.60px);opacity:1}33.75%{transform:translate(817.03px,82.86px);opacity:1}35%{transform:translate(827.28px,84.30px);opacity:1}36.25%{transform:translate(836.96px,85.91px);opacity:1}37.5%{transform:translate(846.02px,87.67px);opacity:1}38.75%{transform:translate(854.38px,89.57px);opacity:1}40%{transform:translate(862.02px,91.60px);opacity:1}41.25%{transform:translate(868.86px,93.76px);opacity:1}42.5%{transform:translate(874.89px,96.02px);opacity:1}43.75%{transform:translate(880.05px,98.37px);opacity:1}45%{transform:translate(884.32px,100.80px);opacity:1}46.25%{transform:translate(887.66px,103.30px);opacity:1}47.5%{transform:translate(890.07px,105.84px);opacity:1}48.75%{transform:translate(891.52px,108.41px);opacity:1}50%{transform:translate(892.00px,111.00px);opacity:1}50.01%,100%{opacity:0}} .orb1b{animation:orb1b 9s linear -10.2s infinite}}</style></defs>
+<rect width="740" height="236" fill="url(#orb-night)" rx="14"/><g transform="translate(46 34) scale(.76)">  <rect class="dust" x="408" y="0" width="537" height="222" fill="url(#orb-stars)"/>
+  <g stroke="url(#streak)" stroke-width="2" stroke-linecap="round" opacity="0" class="shoot"><path d="M636 26l72-29"/></g>
+    <g stroke="url(#streak)" stroke-width="1.6" opacity="0" class="slow"><path d="M956 77l57-23"/></g>
+    <circle cx="721" cy="100" r="205" fill="url(#orb-mist)"/>
+  <g transform="rotate(-20 735 111)" fill="none">
+    <ellipse cx="735" cy="111" rx="198" ry="55" stroke="#9ca8eb" stroke-width="1.2" opacity=".5"/>
+    <ellipse cx="735" cy="111" rx="157" ry="33" stroke="url(#orb-ice)" stroke-width="2"/>
+    <ellipse cx="735" cy="111" rx="143" ry="29" stroke="#71def4" opacity=".48"/>
+    <g class="orb0b" opacity="0"><circle r="12" fill="#8bffee" opacity=".13"/><circle r="6" fill="#8bffee" opacity=".3"/><circle r="3.6" fill="#8bffee"/><circle r="1.6" fill="#fff"/></g><g class="orb1b" opacity="0"><circle r="12" fill="#debaff" opacity=".13"/><circle r="6" fill="#debaff" opacity=".3"/><circle r="3.6" fill="#debaff"/><circle r="1.6" fill="#fff"/></g>
+    
+  </g>
+  <circle cx="735" cy="111" r="79" fill="url(#orb-sea)" stroke="#97c8f4" stroke-width="1.2"/>
+  <g clip-path="url(#orb-body)">
+    <g class="spin"><g transform="rotate(24 735 111)" fill="none" stroke="#ccf8ff" stroke-width="1" opacity=".33">
+      <ellipse cx="735" cy="111" rx="20" ry="79"/><ellipse cx="735" cy="111" rx="51" ry="79"/><ellipse cx="735" cy="111" rx="72" ry="79"/>
+      <ellipse cx="735" cy="111" rx="79" ry="14"/><ellipse cx="735" cy="82" rx="74" ry="12"/><ellipse cx="735" cy="56" rx="57" ry="9"/><ellipse cx="735" cy="140" rx="74" ry="12"/><ellipse cx="735" cy="166" rx="57" ry="9"/>
+    </g></g>
+  </g>
+  <g transform="rotate(-20 735 111)" fill="none">
+    <path d="M537 111a198 55 0 0 0 396 0" stroke="#bdcdfd" opacity=".7" stroke-width="1.3"/>
+    <path d="M578 111a157 33 0 0 0 314 0" stroke="url(#orb-ice)" stroke-width="2.5"/>
+    <path d="M592 111a143 29 0 0 0 286 0" stroke="#8bd7ff" opacity=".7"/>
+    <g class="orb0f" opacity="0"><circle r="12" fill="#8bffee" opacity=".13"/><circle r="6" fill="#8bffee" opacity=".3"/><circle r="3.6" fill="#8bffee"/><circle r="1.6" fill="#fff"/></g><g class="orb1f" opacity="0"><circle r="12" fill="#debaff" opacity=".13"/><circle r="6" fill="#debaff" opacity=".3"/><circle r="3.6" fill="#debaff"/><circle r="1.6" fill="#fff"/></g>
+  </g>
+  <path class="glint" d="M605 33l2 10 9 2-9 2-2 10-2-10-9-2 9-2zM876 151l1 7 7 1-7 2-1 7-2-7-7-2 7-1z" fill="#e2f1ff"/>
+</g><g transform="translate(-17 5)"><g font-family="Consolas, 'Liberation Mono', monospace">
+    <text x="49" y="48" fill="#aec6ed" font-size="18" letter-spacing="2">@LiuJiaXing1220</text>
+    <text x="45" y="132" fill="#f3faff" font-family="Arial, 'Liberation Sans', sans-serif" font-size="83" font-weight="700" letter-spacing="-3">LEoogl</text>
+    <text x="48" y="184" fill="#ceafff" font-size="24">&gt;</text>
+    <g fill="#87fae4" font-size="23">
+      <text class="typing" x="74" y="184" textLength="364" lengthAdjust="spacingAndGlyphs">Java · Python · TypeScript</text>
+      <text class="typing second" x="74" y="184" textLength="364" lengthAdjust="spacingAndGlyphs" opacity="0">AI agents · RAG · Networks</text>
+    </g>
+    <g transform="translate(0,0)"><g class="cursor" transform="translate(364,0)"><path d="M77 164v24" stroke="#87fae4" stroke-width="3"/></g></g>
+  </g></g></svg>
