@@ -10,7 +10,6 @@
 ### 🧑‍💻 About me
 
 - 🔭 I'm exploring **AI agents** and **retrieval-augmented generation (RAG)**.
-- 🧩 I contributed a [fix for duplicate tasks](https://github.com/zszz3/AgentHerd/pull/244) to [AgentHerd](https://github.com/zszz3/AgentHerd).
 - 🌱 I'm learning **Go** and **Docker** · 🎓 **Southeast University**
 - 💬 Ask me about **Java**, **Python**, **JavaScript** and **TypeScript**.
 
