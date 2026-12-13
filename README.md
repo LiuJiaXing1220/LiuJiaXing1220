@@ -1,10 +1,11 @@
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/orbit-mobile.svg">
-  <img src="./assets/orbit.svg" width="100%" alt="LEoogl · Java, Python, TypeScript · AI agents, RAG and networking">
+  <img src="./assets/orbit.svg" width="100%" alt="LEoogl · Java, Python, JavaScript, TypeScript · AI agents, RAG and RSI">
 </picture>
 
 <p align="center">
-  我是 <b>LEoogl</b>，很高兴认识你！</a>
+  我是 <b>LEoogl</b>，很高兴认识你！
+  我正在学习Go、Docker等技术，如果你有什么指导欢迎联系我！</a>
 </p>
 
 ### Tech stack
