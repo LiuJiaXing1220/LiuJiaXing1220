@@ -4,7 +4,7 @@
 </picture>
 
 <p align="center">
-  我是 <b>LEoogl</b>，很高兴认识你！</a>。
+  我是 <b>LEoogl</b>，很高兴认识你！</a>
 </p>
 
 ### Tech stack
